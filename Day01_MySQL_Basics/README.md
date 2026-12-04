@@ -147,7 +147,8 @@ Gained practical experience in:
 ## Course Information
 
 | Details | Information |
-|---|---|
+|Name| Sreelakshmi K H|
+|Register Number| 26pmc155|
 | Course | Master of Computer Applications (MCA) |
 | Academic Year | 2026–2027 |
 | Session | Day 01 – MySQL Basics and Constraints |
