@@ -101,7 +101,7 @@ Day1_MySQL_Basics/
 | `03_student_table.sql` | Creates the student table with constraints |
 | `04_course_table.sql` | Creates the course table |
 | `05_constraint_testing.sql` | Tests different database constraints |
-| `Session1_MySQL_26PMC120.sql` | Contains Session 1 SQL practical exercises |
+| `Session1_MySQL_26PMC155.sql` | Contains Session 1 SQL practical exercises |
 
 ## Practical Verification
 
